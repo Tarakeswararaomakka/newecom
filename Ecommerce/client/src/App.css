@@ -1,0 +1,632 @@
+Modern Navbar
+.modern-navbar {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.75rem 0;
+  transition: all 0.3s ease;
+}
+
+/* Brand Styling */
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: white !important;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.brand-logo:hover {
+  transform: scale(1.05);
+}
+
+.brand-icon {
+  font-size: 2rem;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.brand-text {
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Search Container */
+.search-container {
+  width: 40%;
+  max-width: 500px;
+}
+
+/* Modern Nav Links */
+.modern-nav-link {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-weight: 500;
+  padding: 0.5rem 1rem !important;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: relative;
+  text-decoration: none;
+  border: none;
+  background: transparent;
+}
+
+.modern-nav-link:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: white !important;
+  transform: translateY(-2px);
+}
+
+.modern-nav-link.active {
+  background: rgba(255, 255, 255, 0.2);
+  color: white !important;
+  font-weight: 600;
+}
+
+/* Login Button Special Style */
+.btn-login {
+  background: rgba(255, 255, 255, 0.2) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.btn-login:hover {
+  background: rgba(255, 255, 255, 0.3) !important;
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* User Dropdown */
+.user-dropdown {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.user-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: white;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.user-name {
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Modern Dropdown */
+.modern-dropdown {
+  border: none;
+  border-radius: 12px;
+  padding: 0.5rem 0;
+  min-width: 220px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) !important;
+  animation: dropdownFadeIn 0.2s ease;
+}
+
+@keyframes dropdownFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modern-dropdown-item {
+  padding: 0.6rem 1.25rem;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  color: #333;
+}
+
+.modern-dropdown-item:hover {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white !important;
+  padding-left: 1.5rem;
+}
+
+/* Cart Styling */
+.cart-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+}
+
+.cart-icon {
+  font-size: 1.3rem;
+}
+
+.cart-text {
+  font-weight: 600;
+}
+
+.cart-badge .ant-badge-count {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  box-shadow: 0 2px 8px rgba(245, 87, 108, 0.4);
+  font-weight: 700;
+}
+
+/* Mobile Toggle */
+.navbar-toggler {
+  color: white;
+  border-color: rgba(255, 255, 255, 0.3) !important;
+  padding: 0.5rem 0.75rem;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.25);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991.98px) {
+  .modern-navbar {
+    padding: 0.5rem 0;
+  }
+
+  .modern-nav-link {
+    padding: 0.75rem 1rem !important;
+    margin: 0.25rem 0;
+  }
+
+  .navbar-nav {
+    padding-top: 1rem;
+  }
+
+  .user-name {
+    max-width: none;
+  }
+}
+
+/* Smooth transitions for all interactive elements */
+* {
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+/* Dropdown divider styling */
+.dropdown-divider {
+  border-color: rgba(0, 0, 0, 0.08);
+}
+
+/* Additional hover effects */
+.dropdown-menu {
+  margin-top: 0.5rem !important;
+}
+
+.navbar-nav .nav-item {
+  margin: 0 0.1rem;
+}
+
+.footer {
+  background-color: #f8f9fa;
+  padding: 40px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  font-size: 24px;
+  color: #333;
+  text-decoration: none;
+}
+
+.footer-links {
+  margin-top: 20px;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.chat-icon {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background-color: #28a745;
+  color: white;
+  border-radius: 50%;
+  padding: 12px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* ===============================
+   MODERN STICKY NAVBAR (FIXED)
+   =============================== */
+
+/* TOP OF PAGE */
+.modern-navbar.top {
+  background: transparent;
+}
+
+.modern-navbar.top .modern-nav-link,
+.modern-navbar.top .brand-logo {
+  color: #111827 !important; /* dark text */
+}
+
+/* AFTER SCROLL */
+.modern-navbar.scrolled {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.modern-navbar.scrolled .modern-nav-link,
+.modern-navbar.scrolled .brand-logo {
+  color: #ffffff !important;
+}
+
+
+/* ===============================
+   BRAND
+   =============================== */
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #ffffff !important;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand-icon {
+  font-size: 2rem;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.25));
+}
+
+.brand-text {
+  letter-spacing: 1px;
+}
+
+/* ===============================
+   SEARCH
+   =============================== */
+
+.search-container {
+  width: 40%;
+  max-width: 500px;
+}
+
+/* ===============================
+   NAV LINKS — ALWAYS VISIBLE
+   =============================== */
+
+.modern-nav-link {
+  color: #ffffff !important;
+  font-weight: 600;
+  padding: 0.5rem 1rem !important;
+  border-radius: 8px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.modern-nav-link:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-1px);
+}
+
+.modern-nav-link.active {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ===============================
+   LOGIN BUTTON
+   =============================== */
+
+.btn-login {
+  background: rgba(255, 255, 255, 0.25) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.btn-login:hover {
+  background: rgba(255, 255, 255, 0.35) !important;
+}
+
+/* ===============================
+   USER DROPDOWN
+   =============================== */
+
+.user-dropdown {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.user-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f093fb, #f5576c);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.user-name {
+  max-width: 120px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ===============================
+   DROPDOWN MENU
+   =============================== */
+
+.modern-dropdown {
+  border-radius: 12px;
+  padding: 0.5rem 0;
+  min-width: 220px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+}
+
+.modern-dropdown-item {
+  padding: 0.6rem 1.25rem;
+  font-weight: 500;
+  color: #111827;
+}
+
+.modern-dropdown-item:hover {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #ffffff !important;
+}
+
+/* ===============================
+   CART
+   =============================== */
+
+.cart-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cart-icon {
+  font-size: 1.3rem;
+}
+
+.cart-badge .ant-badge-count {
+  background: linear-gradient(135deg, #f093fb, #f5576c);
+  font-weight: 700;
+}
+
+/* ===============================
+   MOBILE MENU FIX
+   =============================== */
+
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 0 0 16px 16px;
+    padding-bottom: 1rem;
+  }
+
+  .modern-nav-link {
+    padding: 0.75rem 1rem !important;
+  }
+}
+
+/* ===============================
+   TOGGLER
+   =============================== */
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='white' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+/* --- Base Navbar Styling --- */
+.custom-navbar {
+    /* Subtle modern color or gradient */
+    background-color: rgba(255, 255, 255, 0.95); 
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Apply a subtle glass/frosted effect when sticky or scrolled */
+.custom-navbar.sticky-top {
+    /* Glassmorphism/Frosted Glass Effect */
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    background-color: rgba(255, 255, 255, 0.85); /* Slightly transparent white */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Brand Logo --- */
+.brand-logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color, #007bff) !important; /* Use your primary color */
+}
+
+.brand-icon {
+    font-size: 1.8rem;
+    margin-right: 5px;
+}
+
+/* --- Navigation Links --- */
+.modern-nav-link {
+    padding: 0.5rem 1rem;
+    border-radius: 8px; /* Slightly rounded corners */
+    color: #333 !important;
+    font-weight: 500;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.modern-nav-link:hover {
+    color: var(--primary-color, #007bff) !important;
+    background-color: rgba(0, 123, 255, 0.05); /* Very light highlight on hover */
+}
+
+.modern-nav-link.active-link {
+    background-color: var(--primary-color, #007bff);
+    color: white !important;
+    font-weight: 600;
+}
+
+/* --- Login Button --- */
+.btn-login {
+    background-color: var(--secondary-color, #28a745); /* Highlight login button */
+    color: white !important;
+    padding: 0.5rem 1.25rem;
+    border-radius: 20px; /* Pill-shaped button */
+    margin-left: 0.5rem;
+}
+
+.btn-login:hover {
+    background-color: var(--secondary-color-dark, #218838);
+}
+
+/* --- User Dropdown & Avatar --- */
+.user-dropdown {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0.5rem 1rem;
+}
+
+.user-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #f0f0f0;
+    color: var(--primary-color, #007bff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 18px;
+    border: 2px solid var(--primary-color, #007bff);
+}
+
+/* --- Dropdown Menu Customization --- */
+.custom-dropdown {
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    /* Subtle fade in effect */
+    animation: fadeIn 0.3s ease-out;
+}
+
+.custom-dropdown-item {
+    padding: 8px 16px;
+    transition: background-color 0.2s ease;
+}
+
+.custom-dropdown-item:hover {
+    background-color: rgba(0, 123, 255, 0.08);
+    color: var(--primary-color, #007bff);
+}
+
+/* --- Cart Link & Badge --- */
+.cart-link {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 1rem;
+    padding-right: 0 !important; /* Adjust padding for badge */
+}
+
+.cart-icon {
+    font-size: 1.2rem;
+}
+
+.ant-badge-count {
+    background-color: #ff4d4f !important; /* Ant Design badge color */
+    color: white !important;
+    box-shadow: none;
+    min-width: 18px;
+    height: 18px;
+    line-height: 18px;
+    padding: 0 4px;
+    font-size: 0.75rem;
+}
+
+/* Ensure Cart text is visible on desktop */
+.cart-text {
+    display: inline-block;
+    margin-left: 5px;
+}
+
+
+/* --- Mobile Responsiveness (Small screens, < 992px) --- */
+@media (max-width: 991.98px) {
+    /* Center the toggle and items */
+    .navbar-toggler {
+        padding: 0.25rem 0.5rem;
+    }
+    
+    /* Make the collapse menu full width and clear */
+    .navbar-collapse {
+        margin-top: 10px;
+        background-color: white; /* Solid background for clarity on mobile */
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        padding: 10px 15px;
+    }
+
+    /* Full width links for better touch target */
+    .modern-nav-link {
+        width: 100%;
+        text-align: left;
+        padding: 0.75rem 1rem;
+    }
+
+    .nav-item {
+        margin-bottom: 5px;
+    }
+
+    .btn-login {
+        margin-left: 0;
+    }
+
+    /* Cart link on mobile inside the menu */
+    .cart-link {
+        display: none !important; /* Hide the one inside the collapse on mobile, use the one outside */
+    }
+
+    /* Mobile specific cart badge styling (outside the collapse) */
+    .cart-badge-mobile .ant-badge-count {
+        position: absolute;
+        top: -5px;
+        right: -5px;
+    }
+
+    /* User dropdown in mobile menu should look like a link */
+    .user-dropdown {
+        justify-content: flex-start;
+        padding: 0.75rem 1rem;
+    }
+    
+    .user-name {
+        display: inline-block !important; /* Show name in mobile menu */
+    }
+}
